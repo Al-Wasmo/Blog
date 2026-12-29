@@ -140,8 +140,10 @@ const hasToc = Astro.slots.has("toc")
     }
   }
 
-  page-grid[data-has-toc] > page-content {
-    grid-column: 2 / 10;
+  @media (width >= 64rem) {
+    page-grid[data-has-toc] > page-content {
+      grid-column: 1 / 10;
+    }
   }
 
   page-grid[data-content-top="tight"] > page-content {

@@ -6,7 +6,7 @@ prose-content {
 
   :is(strong, b) {
     color: var(--foreground);
-    font-weight: var(--font-weight-medium);
+    font-weight: 600;
   }
 
   :is(em, i) {

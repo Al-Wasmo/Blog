@@ -3,7 +3,7 @@ prose-content {
     padding-inline-start: 1.5rem;
 
     :is(ul, ol) {
-      margin-block: 0.5em 0;
+      margin-block: var(--space-2xs) 0;
     }
   }
 
@@ -36,8 +36,11 @@ prose-content {
     }
   }
 
+  li + li {
+    margin-block-start: var(--space-2xs);
+  }
+
   li {
-    margin-block-start: 0.5em;
     padding-inline-start: 0.5rem;
 
     &::marker {

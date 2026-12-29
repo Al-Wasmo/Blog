@@ -12,10 +12,9 @@
   --tracking-tight: -0.015em;
   --leading-offset: 0.65rem;
 
-  --prose-foreground: color-mix(in oklab, var(--foreground) 80%, transparent);
-  --prose-marker:     color-mix(in oklab, var(--foreground) 30%, transparent);
+  --prose-marker: var(--muted-foreground);
 
-  --measure: 40rem;
+  --measure: 48rem;
 }
 
 *,
@@ -49,9 +48,10 @@ a {
 }
 
 prose-content {
+  --tracking-tight: normal;
   display: block;
-  font-size: var(--step-0);
-  line-height: calc(var(--leading-offset) + 1em);
+  font-size: clamp(1.125rem, 1.0625rem + 0.25vw, 1.25rem);
+  line-height: 1.7;
   color: var(--foreground);
   text-wrap: pretty;
   overflow-wrap: break-word;
@@ -69,7 +69,7 @@ prose-content {
       math-display,
       .expressive-code
     ) {
-    margin-block: 0 1em;
+    margin-block: 0 var(--space-s);
   }
 
   > :first-child {
